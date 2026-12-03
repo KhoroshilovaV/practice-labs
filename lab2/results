@@ -1,0 +1,53 @@
+1. Общая выручка по регионам:
+Region
+Kazan     120000.0
+Moscow    250000.0
+SPb       180000.0
+Name: Revenue, dtype: float64
+
+2. Количество заказов для каждого продукта:
+Product
+Laptop    4
+Phone     3
+Tablet    3
+Name: OrderID, dtype: int64
+
+3. Таблица без столбцов, содержащих NaN:
+   OrderID Product  Quantity
+0      101  Laptop         1
+1      102   Phone         2
+2      103  Tablet         1
+3      104  Laptop         3
+4      105   Phone         1
+5      106  Laptop         2
+6      107  Tablet         1
+7      108   Phone         4
+8      109  Laptop         1
+9      110  Tablet         2
+
+4. Таблица после переименования столбцов:
+    ID Product  Qty    Price  Region   Revenue
+0  101  Laptop    1  50000.0  Moscow   50000.0
+1  102   Phone    2  30000.0     SPb   60000.0
+2  103  Tablet    1  20000.0   Kazan   20000.0
+3  104  Laptop    3  50000.0  Moscow  150000.0
+4  105   Phone    1      NaN     SPb       NaN
+5  106  Laptop    2  50000.0   Kazan  100000.0
+6  107  Tablet    1  20000.0     NaN   20000.0
+7  108   Phone    4  30000.0     SPb  120000.0
+8  109  Laptop    1  50000.0  Moscow   50000.0
+9  110  Tablet    2      NaN   Kazan       NaN
+
+5. Таблица sales с добавленной строкой:
+    OrderID  Product  Quantity    Price  Region   Revenue
+0       101   Laptop         1  50000.0  Moscow   50000.0
+1       102    Phone         2  30000.0     SPb   60000.0
+2       103   Tablet         1  20000.0   Kazan   20000.0
+3       104   Laptop         3  50000.0  Moscow  150000.0
+4       105    Phone         1      NaN     SPb       NaN
+5       106   Laptop         2  50000.0   Kazan  100000.0
+6       107   Tablet         1  20000.0     NaN   20000.0
+7       108    Phone         4  30000.0     SPb  120000.0
+8       109   Laptop         1  50000.0  Moscow   50000.0
+9       110   Tablet         2      NaN   Kazan       NaN
+10      111  Monitor         1  15000.0  Moscow   15000.0
