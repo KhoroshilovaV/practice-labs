@@ -1,0 +1,6 @@
+{
+    "unique_users": 100,
+    "unique_products": 30,
+    "total_orders": 15000,
+    "total_revenue": 384543648.0
+}
