@@ -1,0 +1,52 @@
+Исходный DataFrame:
+   ID     Name  Age    City  Salary
+0   1    Alice   23  Moscow   50000
+1   2      Bob   35     SPb   70000
+2   3  Charlie   29  Moscow   60000
+3   4    David   40   Kazan   80000
+4   5      Eva   28     SPb   55000
+5   6    Frank   45  Moscow   90000
+6   7    Grace   32     SPb   65000
+7   8    Helen   27   Kazan   58000
+8   9     Ivan   38  Moscow   75000
+9  10    Julia   31     SPb   62000
+
+1. Статистическая сводка (.describe()):
+             ID        Age        Salary
+count  10.00000  10.000000     10.000000
+mean    5.50000  32.800000  66500.000000
+std     3.02765   6.696599  12294.985428
+min     1.00000  23.000000  50000.000000
+25%     3.25000  28.250000  58500.000000
+50%     5.50000  31.500000  63500.000000
+75%     7.75000  37.250000  73750.000000
+max    10.00000  45.000000  90000.000000
+
+2. Строки 3-7 (через .iloc[]):
+   ID   Name  Age    City  Salary
+3   4  David   40   Kazan   80000
+4   5    Eva   28     SPb   55000
+5   6  Frank   45  Moscow   90000
+6   7  Grace   32     SPb   65000
+7   8  Helen   27   Kazan   58000
+
+3. Строки, где Name начинается с 'A' или 'E':
+   ID   Name  Age    City  Salary
+0   1  Alice   23  Moscow   50000
+4   5    Eva   28     SPb   55000
+
+4. Стандартное отклонение Age:
+6.696599468718765
+
+5. Нормализация Salary:
+      Name  Salary  Salary_normalized
+0    Alice   50000              0.000
+1      Bob   70000              0.500
+2  Charlie   60000              0.250
+3    David   80000              0.750
+4      Eva   55000              0.125
+5    Frank   90000              1.000
+6    Grace   65000              0.375
+7    Helen   58000              0.200
+8     Ivan   75000              0.625
+9    Julia   62000              0.300
