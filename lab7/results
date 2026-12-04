@@ -1,0 +1,27 @@
+Доля статусов (%):
+status
+paid         80.21
+cancelled    14.75
+refunded      5.04
+Name: proportion, dtype: float64
+Pivot table:
+status     cancelled  paid  refunded
+weekday                             
+Friday           284  1725        96
+Monday           340  1680       105
+Saturday         315  1701       116
+Sunday           309  1687       111
+Thursday         311  1830       115
+Tuesday          299  1707       114
+Wednesday        354  1702        99
+Проблемные заказы по дням:
+status     cancelled  refunded  problem
+weekday                                
+Friday           284        96      380
+Monday           340       105      445
+Saturday         315       116      431
+Sunday           309       111      420
+Thursday         311       115      426
+Tuesday          299       114      413
+Wednesday        354        99      453
+День с максимумом проблемных заказов: Wednesday
